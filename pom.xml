@@ -9,10 +9,11 @@
 		<relativePath/> <!-- lookup parent from repository -->
 	</parent>
 	<groupId>com.example</groupId>
-	<artifactId>demo</artifactId>
+	<artifactId>document-pipeline-spring-kafka</artifactId>
 	<version>0.0.1-SNAPSHOT</version>
-	<name>DocumentIngested</name>
-	<description>Demo project for Spring Boot</description>
+	<name>Document Pipeline – Spring Kafka</name>
+	<description>Event-driven document processing pipeline using Spring Boot and Apache Kafka</description>
+
 	<url/>
 	<licenses>
 		<license/>
